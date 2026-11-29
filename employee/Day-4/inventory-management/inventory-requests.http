@@ -1,0 +1,40 @@
+### Add a product
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{
+  "name": "Wireless Mouse",
+  "sku": "WM-1001",
+  "category": "Electronics",
+  "quantity": 25,
+  "price": 799.00
+}
+
+### Get all products
+GET http://localhost:8080/api/products
+
+### Get one product (change 1 to an existing product ID)
+GET http://localhost:8080/api/products/1
+
+### Update a product
+PUT http://localhost:8080/api/products/1
+Content-Type: application/json
+
+{
+  "name": "Wireless Mouse Pro",
+  "sku": "WM-1001",
+  "category": "Electronics",
+  "quantity": 30,
+  "price": 999.00
+}
+
+### Update only the stock quantity
+PATCH http://localhost:8080/api/products/1/stock
+Content-Type: application/json
+
+{
+  "quantity": 40
+}
+
+### Delete a product
+DELETE http://localhost:8080/api/products/1
